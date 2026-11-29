@@ -788,7 +788,18 @@ tr:hover td {
   justify-content: space-between;
   gap: 20px;
   flex-wrap: wrap;
+  max-width: 100%;
+  overflow: hidden;
   box-shadow: var(--shadow-lg);
+}
+
+.resident-hero > div {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.select {
+  max-width: 100%;
 }
 
 .resident-hero-meta {
@@ -1045,11 +1056,11 @@ tr:hover td {
 
   .role-pills {
     width: 100%;
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .role-pill {
-    flex: 1;
     padding: 6px 4px;
     font-size: 0.72rem;
     text-align: center;
