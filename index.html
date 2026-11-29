@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ColonySaathi — Colony Management SaaS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Sidebar -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-logo">🏘️</div>
+        <div>
+          <div class="brand-name">ColonySaathi <span class="demo-badge">LIVE DEMO</span></div>
+          <div class="brand-tagline" id="brandTagline">Ek Platform. Har Colony. Saaf Hisaab.</div>
+        </div>
+      </div>
+
+      <div class="colony-card" id="colonyContextCard">
+        <div class="colony-card-label" id="activeColonyLabel">Active Colony</div>
+        <div class="colony-card-name" id="activeColonyName">Shanti Niketan Colony</div>
+        <div class="colony-card-meta" id="activeColonyMeta">8 Ghar • Nov 2026</div>
+      </div>
+
+      <nav id="sidebarNav" class="sidebar-nav"></nav>
+
+      <div class="sidebar-footer">
+        <div class="audit-pill">
+          <span>🔒</span>
+          <span id="auditNote">Koi entry delete nahi hoti</span>
+        </div>
+        <button id="resetDemoBtn" class="reset-btn" title="Reset Demo Data">
+          🔄 <span id="resetBtnText">Demo Data Reset Karein</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Backdrop for mobile sidebar -->
+    <div id="sidebarBackdrop" class="sidebar-backdrop"></div>
+
+    <!-- Right Workspace -->
+    <div class="workspace">
+      <!-- Top Bar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="mobileMenuBtn" class="icon-btn mobile-only" aria-label="Menu">☰</button>
+          <div class="breadcrumb" id="topbarBreadcrumb">Dashboard</div>
+        </div>
+
+        <div class="topbar-controls">
+          <div class="control-group">
+            <span class="control-label" id="roleLabel">Aap kaun hain:</span>
+            <div class="role-pills" id="roleSwitcher">
+              <button class="role-pill active" data-role="committee">🏛️ Committee</button>
+              <button class="role-pill" data-role="resident">🏠 Rehne Wale</button>
+              <button class="role-pill" data-role="admin">👑 Super Admin</button>
+            </div>
+          </div>
+
+          <button id="langToggle" class="lang-btn" title="Switch Language">
+            🌐 <span id="langText">Hinglish</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Content Area -->
+      <main id="mainContent" class="main-content"></main>
+    </div>
+  </div>
+
+  <!-- Modal Container -->
+  <div id="modalOverlay" class="modal-overlay hidden">
+    <div id="modalDialog" class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modalTitle">Modal Title</h3>
+        <button id="modalCloseBtn" class="icon-btn" aria-label="Close">✕</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+      <div id="modalFooter" class="modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastContainer" class="toast-container"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
