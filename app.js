@@ -340,7 +340,7 @@ function renderHouses() {
 
     <div class="card">
       <div class="filter-bar">
-        <input class="input" style="min-width:240px;flex:1" placeholder="${hi ? "Ghar No. ya Naam khojein (e.g. A-104, Sharma)..." : "Search house or resident..."}"
+        <input class="input" style="min-width:0;flex:1" placeholder="${hi ? "Ghar No. ya Naam khojein (e.g. A-104, Sharma)..." : "Search house or resident..."}"
           value="${escapeHtml(state.houseSearch)}" oninput="state.houseSearch=this.value; renderPage()" />
         <select class="select" onchange="state.houseFilter=this.value; renderPage()">
           <option value="all" ${state.houseFilter === "all" ? "selected" : ""}>${hi ? "Sabhi Ghar" : "All Houses"} (${DEMO_DATA.houses.length})</option>
@@ -629,7 +629,7 @@ function renderComplaints() {
           return `
             <div class="card" style="margin:0">
               <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
-                <div style="flex:1;min-width:240px">
+                <div style="flex:1;min-width:0">
                   <span class="badge ${badge}">${escapeHtml(c.status)}</span>
                   <span class="badge badge-gray">${escapeHtml(c.category)}</span>
                   <h3 style="margin-top:8px;font-size:1.02rem">${escapeHtml(c.title)}</h3>
